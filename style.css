@@ -1,0 +1,55 @@
+body{
+  background: pink;
+}
+
+
+
+
+
+h1{
+  color: hotpink;
+  text-align: center;
+  background-color: white;
+  padding: 20px 50px;
+  border-radius: 20%;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 2em;
+  
+
+  
+}
+
+p{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-shadow: black;
+  
+}
+a{
+  color: #000;
+  background-color: white;
+}
+
+img{
+  padding: 40px;
+}
+h2{
+  padding: 20px;
+}
+.hello{
+  background-color: white;
+}
+  
+.anas{
+  background-image: url("IMG_2443.jpeg");
+  
+
+}
+
+div{
+  background-color: rebeccapurple;
+ 
+  color: white;
+  margin: 50px top: 50px right: 50px;;;
+  
+  
+}
